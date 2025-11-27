@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .parent {
+        display: grid;
+        grid-template-areas:
+          "header header header"
+          "scrolbar scrolbar scrolbar"
+          "main main main"
+          "footer footer footer";
+        grid-template-columns: 1fr, 1fr, 1fr;
+        /* grid-template-rows: 100px 300px 500px 150px; */
+        text-align: center;
+        border: 3px solid black;
+        font-weight: bolder;
+        border-radius: 5px;
+      }
+      .child1 {
+        background-color: blue;
+        color: black;
+        grid-area: header;
+        height: 100px;
+        width: 100%;
+        display: flex;
+        font-size: 25px;
+        border: 1px solid black;
+        /* position: relative; */
+        justify-content: space-between;
+        font-weight: bolder;
+        border-radius: 5px;
+      }
+      img {
+        /* height: 100px;
+        width: 200px; */
+        padding-left: 10px;
+        font-weight: bolder;
+      }
+      .search {
+        height: 100px;
+        /* width: 800px; */
+        /* justify-content: center; */
+        /* align-items: center; */
+        display: flex;
+        /* background-color: aquamarine; */
+        font-weight: bolder;
+        color: black;
+      }
+      .search input {
+        height: 40px;
+        border: 1px solid black;
+        border-radius: 5px;
+        font-weight: bolder;
+      }
+      .btn {
+        height: 35px;
+        width: 30px;
+        border-radius: 10px;
+        /* border: 1px solid black; */
+        font-weight: bolder;
+      }
+      .credtionals {
+        display: flex;
+        /* position: absolute; */
+        /* right: 100px; */
+        /* top: 25px; */
+        /* height: 10px; */
+        font-weight: bolder;
+        max-width: 40%;
+      }
+      a {
+        text-decoration: none;
+        color: white;
+        /* padding-left: 50px; */
+        border: 1px solid;
+        height: 35px;
+        /* padding-right: 10px; */
+        padding: 4px 30px;
+        /* background-color: white; */
+        font-weight: bolder;
+        color: black;
+        border-radius: 10px;
+        /* transform: scale(); */
+      }
+      a:hover {
+        background-color: white;
+      }
+
+      .child2 {
+        background-color: white;
+        color: blue;
+        /* grid-area: scrolbar; */
+        font-size: 25px;
+        border: 3px solid black;
+        font-weight: bolder;
+        display: flex;
+      }
+      .child2 img {
+        /* height: 280px;
+            width: 100%;
+            padding: 5px;
+            border: 1px solid black;
+            gap: 10px; */
+      }
+      .child2 .card1 img {
+        height: 280px;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid black;
+        gap: 10px;
+      }
+      .child2 .card2 img {
+        height: 280px;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid black;
+        gap: 5px;
+      }
+      .child2 .card3 img {
+        height: 280px;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid black;
+        gap: 5px;
+      }
+      .child3 {
+        background-color: white;
+        color: blue;
+        /* grid-area: main; */
+        font-size: 25px;
+        border: 3px solid black;
+        font-weight: bolder;
+      }
+
+      .maincards {
+        display: flex;
+        justify-content: space-between;
+        font-weight: bolder;
+        /* border: 1px solid black; */
+      }
+      .topdeals {
+        display: flex;
+        border: 2px solid whitesmoke;
+        background-color: beige;
+        justify-content: space-between;
+        height: 200px;
+        justify-content: center;
+        align-items: end;
+      }
+      .topdeals img {
+        border: 1px solid white;
+        /* height: 100px; */
+      }
+      .topdeals .bigsale img {
+        height: 190px;
+        width: auto;
+        /* background-color: antiquewhite; */
+      }
+
+      .cards {
+        display: flex;
+        height: 500px;
+      }
+      .cards .card1,
+      .card2,
+      .card3 {
+        border: 2px solid blue;
+        width: 370px;
+      }
+      .child4 {
+        background-color: rgb(221, 117, 193);
+        color: blue;
+        grid-area: footer;
+        font-size: 25px;
+        border: 3px solid black;
+        font-weight: bolder;
+      }
+
+      .serch-bar {
+        width: 60%;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="child1">
+        <div class="serch-bar">
+          <div class="img" style="height: 200px; width: 200px">
+            <img src="pngwing.com.png" alt="" />
+          </div>
+          <div class="search">
+            <input type="text" placeholder="Search for products and brands" />
+            <button>
+              <img class="btn" src="icons8-search-50.png" alt="" />
+            </button>
+          </div>
+        </div>
+        <div class="credtionals" style="gap: 50px">
+          <a href="">
+            <select>
+              <option>My profile</option>
+              <option>My Orders</option>
+              <option>Accounts</option>
+            </select>
+          </a>
+          <a href="filpcreds.html">login</a>
+          <a href="">Cart</a>
+          <a href="">⋮</a>
+        </div>
+      </div>
+
+      <!-- <div class="child2">
+        <div class="card1">
+          <marquee>
+            <img src="BBD-1.jpeg" alt="" />
+          </marquee>
+        </div>
+        <div class="card2">
+          <marquee>
+            <img src="bigbillion.png" alt="" />
+          </marquee>
+        </div>
+        <div class="card3">
+          <marquee>
+            <img src="BBD-3.jpeg" alt="" />
+          </marquee>
+        </div>
+      </div> -->
+
+      <!-- <div class="child3">
+        <div class="maincards">
+          <div>
+            <img src="lap-img.png" alt="" />
+            <h2>Electrinics</h2>
+          </div>
+          <div>
+            <img src="girl boy fashion.png" alt="" />
+            <h2>Fashion</h2>
+          </div>
+          <div>
+            <img src="Home & Furniture.png" alt="" />
+            <h2>Home & Furniture</h2>
+          </div>
+          <div>
+            <img src="Vechicle.png.png" alt="" />
+            <h2>Vechicle</h2>
+          </div>
+          <div>
+            <img src="grocery.png.png" alt="" />
+            <h2>grocery</h2>
+          </div>
+        </div>
+        <div class="topdeals">
+          <div class="bigsale">
+            <img src="Top Deals/big sale.png" alt="" />
+          </div>
+          <div>
+            <img src="Top Deals/WM.com (15).png" alt="" />WashingMachine
+          </div>
+          <div><img src="Top Deals/fashion.png.jpg" alt="" />Fashions</div>
+          <div><img src="Top Deals/h&f.png.png" alt="" />Furnitures</div>
+          <div><img src="Top Deals/scoty.com.png" alt="" />Vechicles</div>
+          <div><img src="Top Deals/grocery.png" alt="" />Grocery</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="cards">
+        <div class="card1">
+          <div><img src="mainsection/applephone.webp" alt="" /></div>
+          <div><img src="mainsection/realme neckbands.webp" alt="" /></div>
+          <div><img src="mainsection/fashionsare.webp" alt="" /></div>
+          <div><img src="mainsection/laptop.webp" alt="" /></div>
+        </div>
+        <div class="card2">
+          <div><img src="mainsection/boatheadset.webp" alt="" /></div>
+          <div><img src="mainsection/fashionsare.webp" alt="" /></div>
+          <div><img src="mainsection/powerbank.webp" alt="" /></div>
+          <div><img src="mainsection/powerbank.webp" alt="" /></div>
+        </div>
+        <div class="card3"></div>
+      </div> -->
+      <!-- <div class="child4">footer</div> -->
+    </div>
+  </body>
+</html>
